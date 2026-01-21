@@ -15,6 +15,7 @@ Blueprints are *not* deployment files. Capabilities are expected to already be r
 ## Layout
 
 - `blueprints/` — blueprint YAML files
+- Naming/versioning conventions: see `blueprints/README.md`
 
 ## Versioning
 
