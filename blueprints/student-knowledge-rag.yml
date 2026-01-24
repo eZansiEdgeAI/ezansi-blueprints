@@ -13,12 +13,23 @@ requires_types:
   - text-generation
 
 optional_types:
-  - embedding
+  - text-embeddings
+
+# Optional: stable capability ID hints (contract "name" values).
+# Used by orchestration tooling to pick the intended provider when multiple exist.
+capability_hints:
+  vector-search: chromadb-retrieval
+  text-generation: ollama-llm
 
 defaults:
   collection: student
   top_k: 3
   llm_model: tinyllama
+
+# Optional: target device/profile hint for orchestration tools.
+# If omitted, tools should auto-detect the host.
+target_device:
+  profile: auto
 
 flow:
   - step: ingest
