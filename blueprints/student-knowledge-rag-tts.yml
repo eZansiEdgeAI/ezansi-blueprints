@@ -79,6 +79,9 @@ flow:
 
             Answer:
           stream: false
+          # Keep the response short so this blueprint runs on Raspberry Pi / CPU-only.
+          options:
+            num_predict: 32
 
   - step: speak
     description: Optionally synthesize the final answer to WAV audio.
