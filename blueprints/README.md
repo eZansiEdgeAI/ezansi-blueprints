@@ -39,3 +39,7 @@ Each blueprint **must** include:
 - Flows should only target **platform-core** (`POST /`), never direct capability URLs.
 - Use named contract endpoints via `payload.endpoint` (e.g. `generate`, `query`) rather than hardcoding paths.
 - Keep defaults conservative (small models, small `top_k`) unless a blueprint explicitly targets higher-end devices.
+
+## ADRs
+
+For rationale behind blueprint design changes (types, placeholders, flow conventions), see `docs/adr/`.

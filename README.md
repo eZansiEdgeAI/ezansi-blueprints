@@ -36,6 +36,10 @@ The reference implementation lives in platform-core docs:
 - `blueprints/` — blueprint YAML files
 - Naming/versioning conventions: see `blueprints/README.md`
 
+## ADRs
+
+- Blueprint design decisions live in `docs/adr/`.
+
 ## Versioning
 
 Blueprints are versioned per-file via `version` and should be backwards compatible where practical.
